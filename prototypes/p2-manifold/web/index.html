@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>P2 Manifold: Testseite</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f7f8;
+        --fg: #1d2329;
+        --muted: #5b6670;
+        --line: #cfd6dc;
+        --accent: #1b5e7a;
+        --go: #1a7f45;
+        --cond: #946200;
+        --nogo: #b3261e;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #14181c;
+          --fg: #e8ecef;
+          --muted: #9aa5ae;
+          --line: #2c353d;
+          --accent: #6cc0e0;
+          --go: #5fd18d;
+          --cond: #e6b84d;
+          --nogo: #ff8a80;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+      }
+      header,
+      main {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 16px 20px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      p {
+        margin: 0 0 8px;
+        color: var(--muted);
+      }
+      .bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        margin: 12px 0;
+      }
+      button {
+        font: inherit;
+        padding: 8px 14px;
+        border: 1px solid var(--accent);
+        background: var(--accent);
+        color: var(--bg);
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button.secondary {
+        background: transparent;
+        color: var(--accent);
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: progress;
+      }
+      button:focus-visible,
+      input:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+      }
+      input {
+        font: inherit;
+        width: 5em;
+        padding: 6px;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: transparent;
+        color: inherit;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 16px;
+      }
+      @media (max-width: 800px) {
+        .layout {
+          grid-template-columns: 1fr;
+        }
+      }
+      canvas {
+        width: 100%;
+        height: 420px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: #0f1418;
+        display: block;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 8px 0 16px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 6px 8px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+      }
+      .Go {
+        color: var(--go);
+        font-weight: 600;
+      }
+      .Bedingtes {
+        color: var(--cond);
+        font-weight: 600;
+      }
+      .No-Go {
+        color: var(--nogo);
+        font-weight: 600;
+      }
+      #status {
+        min-height: 1.5em;
+        color: var(--muted);
+      }
+      pre {
+        white-space: pre-wrap;
+        word-break: break-word;
+        border: 1px solid var(--line);
+        padding: 8px;
+        border-radius: 6px;
+        max-height: 220px;
+        overflow: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>P2 Manifold: Testseite</h1>
+      <p>
+        Wegwerf-Experiment für Prototyp P2 (kein Produktcode). Die Berechnungen laufen in einem Web
+        Worker. Für das verbindliche Urteil bitte auf Gerät A in Chrome oder Edge ausführen.
+      </p>
+    </header>
+    <main>
+      <div class="bar">
+        <button id="btn-alles">Vollständige Messung starten</button>
+        <button id="btn-ref" class="secondary">Nur Referenzfälle</button>
+        <button id="btn-schrank" class="secondary">Schrank anzeigen</button>
+        <label
+          >Wiederholungen je Klasse <input id="reps" type="number" min="3" max="100" value="15"
+        /></label>
+      </div>
+      <div id="status" role="status" aria-live="polite">Bereit.</div>
+      <div class="layout">
+        <canvas id="ansicht" aria-label="3D-Ansicht des Referenzschranks"></canvas>
+        <div id="ergebnis"></div>
+      </div>
+      <h2>Messdaten zum Kopieren</h2>
+      <p>Bitte den folgenden Text in den Ergebnisbericht (Abschnitt Gerät A) einfügen.</p>
+      <pre id="json" tabindex="0"></pre>
+      <button id="btn-kopieren" class="secondary">In die Zwischenablage kopieren</button>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
