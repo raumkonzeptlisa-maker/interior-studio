@@ -1,0 +1,670 @@
+{
+ "hinweis": "TESTWERTE (Abschnitt 2.D, Architektur v0.4.1). Einheit: Millimeter. x = Breite, y = Tiefe (vorne nach hinten), z = Hoehe.",
+ "aussenmass": [
+  2895,
+  580,
+  2400
+ ],
+ "teile": [
+  {
+   "key": "seitenteil",
+   "index": 0,
+   "material": "korpus",
+   "origin": [
+    0,
+    19,
+    0
+   ],
+   "size": [
+    19,
+    553,
+    2400
+   ]
+  },
+  {
+   "key": "seitenteil",
+   "index": 1,
+   "material": "korpus",
+   "origin": [
+    2876,
+    19,
+    0
+   ],
+   "size": [
+    19,
+    553,
+    2400
+   ]
+  },
+  {
+   "key": "zwischenwand",
+   "index": 0,
+   "material": "korpus",
+   "origin": [
+    719,
+    19,
+    19
+   ],
+   "size": [
+    19,
+    553,
+    2362
+   ]
+  },
+  {
+   "key": "zwischenwand",
+   "index": 1,
+   "material": "korpus",
+   "origin": [
+    1438,
+    19,
+    19
+   ],
+   "size": [
+    19,
+    553,
+    2362
+   ]
+  },
+  {
+   "key": "zwischenwand",
+   "index": 2,
+   "material": "korpus",
+   "origin": [
+    2157,
+    19,
+    19
+   ],
+   "size": [
+    19,
+    553,
+    2362
+   ]
+  },
+  {
+   "key": "oberboden",
+   "index": 0,
+   "material": "korpus",
+   "origin": [
+    19,
+    19,
+    2381
+   ],
+   "size": [
+    700,
+    553,
+    19
+   ]
+  },
+  {
+   "key": "oberboden",
+   "index": 1,
+   "material": "korpus",
+   "origin": [
+    738,
+    19,
+    2381
+   ],
+   "size": [
+    700,
+    553,
+    19
+   ]
+  },
+  {
+   "key": "oberboden",
+   "index": 2,
+   "material": "korpus",
+   "origin": [
+    1457,
+    19,
+    2381
+   ],
+   "size": [
+    700,
+    553,
+    19
+   ]
+  },
+  {
+   "key": "oberboden",
+   "index": 3,
+   "material": "korpus",
+   "origin": [
+    2176,
+    19,
+    2381
+   ],
+   "size": [
+    700,
+    553,
+    19
+   ]
+  },
+  {
+   "key": "unterboden",
+   "index": 0,
+   "material": "korpus",
+   "origin": [
+    19,
+    19,
+    0
+   ],
+   "size": [
+    700,
+    553,
+    19
+   ]
+  },
+  {
+   "key": "unterboden",
+   "index": 1,
+   "material": "korpus",
+   "origin": [
+    738,
+    19,
+    0
+   ],
+   "size": [
+    700,
+    553,
+    19
+   ]
+  },
+  {
+   "key": "unterboden",
+   "index": 2,
+   "material": "korpus",
+   "origin": [
+    1457,
+    19,
+    0
+   ],
+   "size": [
+    700,
+    553,
+    19
+   ]
+  },
+  {
+   "key": "unterboden",
+   "index": 3,
+   "material": "korpus",
+   "origin": [
+    2176,
+    19,
+    0
+   ],
+   "size": [
+    700,
+    553,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 0,
+   "material": "korpus",
+   "origin": [
+    20,
+    19,
+    412.6666666666667
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 1,
+   "material": "korpus",
+   "origin": [
+    20,
+    19,
+    806.3333333333334
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 2,
+   "material": "korpus",
+   "origin": [
+    20,
+    19,
+    1200
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 3,
+   "material": "korpus",
+   "origin": [
+    20,
+    19,
+    1593.6666666666667
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 4,
+   "material": "korpus",
+   "origin": [
+    20,
+    19,
+    1987.3333333333333
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 5,
+   "material": "korpus",
+   "origin": [
+    739,
+    19,
+    412.6666666666667
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 6,
+   "material": "korpus",
+   "origin": [
+    739,
+    19,
+    806.3333333333334
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 7,
+   "material": "korpus",
+   "origin": [
+    739,
+    19,
+    1200
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 8,
+   "material": "korpus",
+   "origin": [
+    739,
+    19,
+    1593.6666666666667
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 9,
+   "material": "korpus",
+   "origin": [
+    739,
+    19,
+    1987.3333333333333
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 10,
+   "material": "korpus",
+   "origin": [
+    1458,
+    19,
+    412.6666666666667
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 11,
+   "material": "korpus",
+   "origin": [
+    1458,
+    19,
+    806.3333333333334
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 12,
+   "material": "korpus",
+   "origin": [
+    1458,
+    19,
+    1200
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 13,
+   "material": "korpus",
+   "origin": [
+    1458,
+    19,
+    1593.6666666666667
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 14,
+   "material": "korpus",
+   "origin": [
+    1458,
+    19,
+    1987.3333333333333
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 15,
+   "material": "korpus",
+   "origin": [
+    2177,
+    19,
+    412.6666666666667
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 16,
+   "material": "korpus",
+   "origin": [
+    2177,
+    19,
+    806.3333333333334
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 17,
+   "material": "korpus",
+   "origin": [
+    2177,
+    19,
+    1200
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 18,
+   "material": "korpus",
+   "origin": [
+    2177,
+    19,
+    1593.6666666666667
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "einlegeboden",
+   "index": 19,
+   "material": "korpus",
+   "origin": [
+    2177,
+    19,
+    1987.3333333333333
+   ],
+   "size": [
+    698,
+    520,
+    19
+   ]
+  },
+  {
+   "key": "rueckwand",
+   "index": 0,
+   "material": "rueckwand",
+   "origin": [
+    0,
+    572,
+    0
+   ],
+   "size": [
+    965,
+    8,
+    2400
+   ]
+  },
+  {
+   "key": "rueckwand",
+   "index": 1,
+   "material": "rueckwand",
+   "origin": [
+    965,
+    572,
+    0
+   ],
+   "size": [
+    965,
+    8,
+    2400
+   ]
+  },
+  {
+   "key": "rueckwand",
+   "index": 2,
+   "material": "rueckwand",
+   "origin": [
+    1930,
+    572,
+    0
+   ],
+   "size": [
+    965,
+    8,
+    2400
+   ]
+  },
+  {
+   "key": "frontUnten",
+   "index": 0,
+   "material": "front",
+   "origin": [
+    3,
+    0,
+    3
+   ],
+   "size": [
+    720,
+    19,
+    1400
+   ]
+  },
+  {
+   "key": "frontUnten",
+   "index": 1,
+   "material": "front",
+   "origin": [
+    726,
+    0,
+    3
+   ],
+   "size": [
+    720,
+    19,
+    1400
+   ]
+  },
+  {
+   "key": "frontUnten",
+   "index": 2,
+   "material": "front",
+   "origin": [
+    1449,
+    0,
+    3
+   ],
+   "size": [
+    720,
+    19,
+    1400
+   ]
+  },
+  {
+   "key": "frontUnten",
+   "index": 3,
+   "material": "front",
+   "origin": [
+    2172,
+    0,
+    3
+   ],
+   "size": [
+    720,
+    19,
+    1400
+   ]
+  },
+  {
+   "key": "frontOben",
+   "index": 0,
+   "material": "front",
+   "origin": [
+    3,
+    0,
+    1406
+   ],
+   "size": [
+    720,
+    19,
+    991
+   ]
+  },
+  {
+   "key": "frontOben",
+   "index": 1,
+   "material": "front",
+   "origin": [
+    726,
+    0,
+    1406
+   ],
+   "size": [
+    720,
+    19,
+    991
+   ]
+  },
+  {
+   "key": "frontOben",
+   "index": 2,
+   "material": "front",
+   "origin": [
+    1449,
+    0,
+    1406
+   ],
+   "size": [
+    720,
+    19,
+    991
+   ]
+  },
+  {
+   "key": "frontOben",
+   "index": 3,
+   "material": "front",
+   "origin": [
+    2172,
+    0,
+    1406
+   ],
+   "size": [
+    720,
+    19,
+    991
+   ]
+  }
+ ]
+}
