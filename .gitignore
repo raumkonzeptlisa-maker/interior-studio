@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+prototypes/*/report/messwerte-*.json
+!prototypes/*/report/messwerte-sandbox.json
+dist-web/
