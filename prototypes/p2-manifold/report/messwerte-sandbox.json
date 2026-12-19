@@ -1,0 +1,824 @@
+{
+  "meta": {
+    "label": "sandbox",
+    "datum": "2026-12-19T21:57:30.271Z",
+    "manifoldVersion": "4.0.0",
+    "node": "v22.24.0",
+    "os": "Linux 6.18.44-fc-v3140 (x64)",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "kerne": 1,
+    "arbeitsspeicherGB": 3.9,
+    "seed": 12345,
+    "wiederholungen": 15,
+    "laeufe": 3
+  },
+  "referenzfaelle": [
+    {
+      "name": "schrank-44-bretter-vereinigung",
+      "status": "NoError",
+      "volumen": 508069721.99999976,
+      "erwartet": 508069722,
+      "abweichung": 4.692635061247805e-16,
+      "gueltig": true,
+      "dauerMs": 56.68377200000003,
+      "dreiecke": 734
+    },
+    {
+      "name": "bretter-reihe-10-buendig",
+      "status": "NoError",
+      "volumen": 73549000,
+      "erwartet": 73549000,
+      "abweichung": 0,
+      "gueltig": true,
+      "dauerMs": 5.823338999999976,
+      "dreiecke": 76
+    },
+    {
+      "name": "wand-tuer-fenster-buendig",
+      "status": "NoError",
+      "volumen": 1022250000,
+      "erwartet": 1022250000,
+      "abweichung": 0,
+      "gueltig": true,
+      "dauerMs": 0.965377999999987,
+      "dreiecke": 48
+    },
+    {
+      "name": "wand-tuer-fenster-ueberstand",
+      "status": "NoError",
+      "volumen": 1022250000,
+      "erwartet": 1022250000,
+      "abweichung": 0,
+      "gueltig": true,
+      "dauerMs": 3.4653129999999805,
+      "dreiecke": 48
+    },
+    {
+      "name": "brett-20-bohrungen-buendig",
+      "status": "NoError",
+      "volumen": 6888826.567763387,
+      "erwartet": 6888826.567763387,
+      "abweichung": 0,
+      "gueltig": true,
+      "dauerMs": 57.395219999999995,
+      "dreiecke": 2652
+    },
+    {
+      "name": "brett-20-bohrungen-durchgehend",
+      "status": "NoError",
+      "volumen": 6888826.567763387,
+      "erwartet": 6888826.567763387,
+      "abweichung": 0,
+      "gueltig": true,
+      "dauerMs": 36.659988,
+      "dreiecke": 2652
+    },
+    {
+      "name": "halbraumschnitt-dachschraege-35grad",
+      "status": "NoError",
+      "volumen": 32016000572.69442,
+      "erwartet": 32016000572.694443,
+      "abweichung": 7.148982753726802e-16,
+      "gueltig": true,
+      "dauerMs": 0.5985640000000103,
+      "dreiecke": 16
+    },
+    {
+      "name": "zwei-quader-vereinigung",
+      "status": "NoError",
+      "volumen": 396000000,
+      "erwartet": 396000000,
+      "abweichung": 0,
+      "gueltig": true,
+      "dauerMs": 0.2924150000000054,
+      "dreiecke": 36
+    },
+    {
+      "name": "zwei-quader-differenz",
+      "status": "NoError",
+      "volumen": 156000000,
+      "erwartet": 156000000,
+      "abweichung": 0,
+      "gueltig": true,
+      "dauerMs": 0.1841670000000022,
+      "dreiecke": 24
+    },
+    {
+      "name": "zwei-quader-schnitt",
+      "status": "NoError",
+      "volumen": 84000000,
+      "erwartet": 84000000,
+      "abweichung": 0,
+      "gueltig": true,
+      "dauerMs": 0.1826599999999985,
+      "dreiecke": 12
+    },
+    {
+      "name": "feines-detail-weit-vom-ursprung",
+      "status": "NoError",
+      "volumen": 998999.9999999851,
+      "erwartet": 999000,
+      "abweichung": 1.4916077271118774e-14,
+      "gueltig": true,
+      "dauerMs": 2.861302999999964,
+      "dreiecke": 24
+    },
+    {
+      "name": "duenne-platte-bei-10000mm",
+      "status": "NoError",
+      "volumen": 4774999.999999993,
+      "erwartet": 4775000,
+      "abweichung": 1.5603310150625818e-15,
+      "gueltig": true,
+      "dauerMs": 0.3260490000000118,
+      "dreiecke": 12
+    }
+  ],
+  "serieA": {
+    "seed": 12345,
+    "anzahl": 1000,
+    "gueltig": 1000,
+    "mitUeberlappung": 786,
+    "erkannt": 0,
+    "still": 0,
+    "maxGegenprobeAbweichung": 2.435739177647559e-10,
+    "dauerGesamtMs": 2771.3859039999998,
+    "faelle": []
+  },
+  "genauigkeit": 1.4916077271118774e-14,
+  "klassen": [
+    {
+      "zielDreiecke": 1000,
+      "eingabeDreiecke": 1024,
+      "alle": {
+        "n": 45,
+        "min": 1.3891639999997096,
+        "median": 1.574565999999777,
+        "p95": 1.7202930000003107,
+        "max": 5.7441859999999
+      },
+      "proOperation": {
+        "union": {
+          "n": 15,
+          "min": 1.625224999999773,
+          "median": 1.6982640000001084,
+          "p95": 5.7441859999999,
+          "max": 5.7441859999999
+        },
+        "difference": {
+          "n": 15,
+          "min": 1.517460999999912,
+          "median": 1.5725359999996726,
+          "p95": 1.601987999999892,
+          "max": 1.601987999999892
+        },
+        "intersection": {
+          "n": 15,
+          "min": 1.3891639999997096,
+          "median": 1.4265900000000329,
+          "p95": 1.8234929999998712,
+          "max": 1.8234929999998712
+        }
+      },
+      "ausgabeDreiecke": 896,
+      "bewertet": true
+    },
+    {
+      "zielDreiecke": 10000,
+      "eingabeDreiecke": 10000,
+      "alle": {
+        "n": 45,
+        "min": 8.074811999999838,
+        "median": 9.07951299999877,
+        "p95": 10.23962400000164,
+        "max": 11.44431799999984
+      },
+      "proOperation": {
+        "union": {
+          "n": 15,
+          "min": 9.875735000000077,
+          "median": 9.962356,
+          "p95": 10.13895999999977,
+          "max": 10.13895999999977
+        },
+        "difference": {
+          "n": 15,
+          "min": 8.922693999999865,
+          "median": 9.017120999999861,
+          "p95": 9.52692399999978,
+          "max": 9.52692399999978
+        },
+        "intersection": {
+          "n": 15,
+          "min": 8.074811999999838,
+          "median": 8.134393000000273,
+          "p95": 8.567465999999968,
+          "max": 8.567465999999968
+        }
+      },
+      "ausgabeDreiecke": 7140,
+      "bewertet": true
+    },
+    {
+      "zielDreiecke": 20000,
+      "eingabeDreiecke": 19600,
+      "alle": {
+        "n": 45,
+        "min": 14.472054999999273,
+        "median": 16.72406199999932,
+        "p95": 19.160437999999886,
+        "max": 29.903659999999945
+      },
+      "proOperation": {
+        "union": {
+          "n": 15,
+          "min": 18.421416000000136,
+          "median": 18.83755299999939,
+          "p95": 19.804723000000195,
+          "max": 19.804723000000195
+        },
+        "difference": {
+          "n": 15,
+          "min": 16.394341000000168,
+          "median": 16.68261900000016,
+          "p95": 17.070856999999705,
+          "max": 17.070856999999705
+        },
+        "intersection": {
+          "n": 15,
+          "min": 14.472054999999273,
+          "median": 14.67020599999978,
+          "p95": 15.120762999999897,
+          "max": 15.120762999999897
+        }
+      },
+      "ausgabeDreiecke": 13572,
+      "bewertet": true
+    },
+    {
+      "zielDreiecke": 50000,
+      "eingabeDreiecke": 50176,
+      "alle": {
+        "n": 45,
+        "min": 33.67388799999935,
+        "median": 39.25415500000054,
+        "p95": 45.09064099999978,
+        "max": 46.405344999999215
+      },
+      "proOperation": {
+        "union": {
+          "n": 15,
+          "min": 43.762612999999874,
+          "median": 44.426166000000194,
+          "p95": 45.54340899999988,
+          "max": 45.54340899999988
+        },
+        "difference": {
+          "n": 15,
+          "min": 37.94473800000014,
+          "median": 38.390104999999494,
+          "p95": 39.244878999999855,
+          "max": 39.244878999999855
+        },
+        "intersection": {
+          "n": 15,
+          "min": 33.67388799999935,
+          "median": 34.06033799999932,
+          "p95": 34.94588299999941,
+          "max": 34.94588299999941
+        }
+      },
+      "ausgabeDreiecke": 33724,
+      "bewertet": false
+    }
+  ],
+  "union44": {
+    "n": 20,
+    "min": 7.165598999999929,
+    "median": 7.290972000000693,
+    "p95": 8.39759199999935,
+    "max": 16.851214000000255
+  },
+  "speicher": {
+    "operationen": 1000,
+    "gcVerfuegbar": true,
+    "zuwachsMitFreigabeMB": 0.25,
+    "zuwachsOhneFreigabe200MB": 393
+  },
+  "bewertung": {
+    "einzel": [
+      {
+        "pruefpunkt": "Referenzfaelle",
+        "wert": "12 von 12 gueltig",
+        "urteil": "Go"
+      },
+      {
+        "pruefpunkt": "Serie A (1000 Operationen)",
+        "wert": "0 ungueltig (0 erkannt, 0 still)",
+        "urteil": "Go"
+      },
+      {
+        "pruefpunkt": "Genauigkeit (Volumen)",
+        "wert": "0,00000 % groesste Abweichung",
+        "urteil": "Go"
+      },
+      {
+        "pruefpunkt": "Dauer 1000 Dreiecke",
+        "wert": "Median 1,6 ms, p95 1,7 ms",
+        "urteil": "Go"
+      },
+      {
+        "pruefpunkt": "Dauer 10000 Dreiecke",
+        "wert": "Median 9,1 ms, p95 10,2 ms",
+        "urteil": "Go"
+      },
+      {
+        "pruefpunkt": "Dauer 20000 Dreiecke",
+        "wert": "Median 16,7 ms, p95 19,2 ms",
+        "urteil": "Go"
+      },
+      {
+        "pruefpunkt": "Vereinigung der 44 Bretter",
+        "wert": "Median 7,3 ms",
+        "urteil": "Go"
+      },
+      {
+        "pruefpunkt": "Blockade der Oberflaeche",
+        "wert": "nur im Browser auf Geraet A messbar",
+        "urteil": "nicht gemessen"
+      },
+      {
+        "pruefpunkt": "Speicherzuwachs (1.000 Operationen)",
+        "wert": "0,3 MB",
+        "urteil": "Go"
+      }
+    ],
+    "gesamt": "Go",
+    "vorlaeufig": true
+  },
+  "einzelLaeufe": {
+    "klassen": [
+      [
+        {
+          "zielDreiecke": 1000,
+          "eingabeDreiecke": 1024,
+          "alle": {
+            "n": 45,
+            "min": 1.3891639999997096,
+            "median": 1.574565999999777,
+            "p95": 1.8234929999998712,
+            "max": 5.7441859999999
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 1.625224999999773,
+              "median": 1.6982640000001084,
+              "p95": 5.7441859999999,
+              "max": 5.7441859999999
+            },
+            "difference": {
+              "n": 15,
+              "min": 1.517460999999912,
+              "median": 1.5725359999996726,
+              "p95": 1.601987999999892,
+              "max": 1.601987999999892
+            },
+            "intersection": {
+              "n": 15,
+              "min": 1.3891639999997096,
+              "median": 1.4265900000000329,
+              "p95": 1.8234929999998712,
+              "max": 1.8234929999998712
+            }
+          },
+          "ausgabeDreiecke": 896,
+          "bewertet": true
+        },
+        {
+          "zielDreiecke": 10000,
+          "eingabeDreiecke": 10000,
+          "alle": {
+            "n": 45,
+            "min": 8.074811999999838,
+            "median": 9.017120999999861,
+            "p95": 10.04270699999961,
+            "max": 10.13895999999977
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 9.875735000000077,
+              "median": 9.962356,
+              "p95": 10.13895999999977,
+              "max": 10.13895999999977
+            },
+            "difference": {
+              "n": 15,
+              "min": 8.922693999999865,
+              "median": 9.017120999999861,
+              "p95": 9.52692399999978,
+              "max": 9.52692399999978
+            },
+            "intersection": {
+              "n": 15,
+              "min": 8.074811999999838,
+              "median": 8.134393000000273,
+              "p95": 8.567465999999968,
+              "max": 8.567465999999968
+            }
+          },
+          "ausgabeDreiecke": 7140,
+          "bewertet": true
+        },
+        {
+          "zielDreiecke": 20000,
+          "eingabeDreiecke": 19600,
+          "alle": {
+            "n": 45,
+            "min": 14.472054999999273,
+            "median": 16.68261900000016,
+            "p95": 19.160437999999886,
+            "max": 19.804723000000195
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 18.421416000000136,
+              "median": 18.83755299999939,
+              "p95": 19.804723000000195,
+              "max": 19.804723000000195
+            },
+            "difference": {
+              "n": 15,
+              "min": 16.394341000000168,
+              "median": 16.68261900000016,
+              "p95": 17.070856999999705,
+              "max": 17.070856999999705
+            },
+            "intersection": {
+              "n": 15,
+              "min": 14.472054999999273,
+              "median": 14.67020599999978,
+              "p95": 15.120762999999897,
+              "max": 15.120762999999897
+            }
+          },
+          "ausgabeDreiecke": 13572,
+          "bewertet": true
+        },
+        {
+          "zielDreiecke": 50000,
+          "eingabeDreiecke": 50176,
+          "alle": {
+            "n": 45,
+            "min": 33.67388799999935,
+            "median": 38.390104999999494,
+            "p95": 45.09064099999978,
+            "max": 45.54340899999988
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 43.762612999999874,
+              "median": 44.426166000000194,
+              "p95": 45.54340899999988,
+              "max": 45.54340899999988
+            },
+            "difference": {
+              "n": 15,
+              "min": 37.94473800000014,
+              "median": 38.390104999999494,
+              "p95": 39.244878999999855,
+              "max": 39.244878999999855
+            },
+            "intersection": {
+              "n": 15,
+              "min": 33.67388799999935,
+              "median": 34.06033799999932,
+              "p95": 34.94588299999941,
+              "max": 34.94588299999941
+            }
+          },
+          "ausgabeDreiecke": 33724,
+          "bewertet": false
+        }
+      ],
+      [
+        {
+          "zielDreiecke": 1000,
+          "eingabeDreiecke": 1024,
+          "alle": {
+            "n": 45,
+            "min": 1.4513819999992847,
+            "median": 1.5942469999999958,
+            "p95": 1.7202930000003107,
+            "max": 1.745492000000013
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 1.6736879999998564,
+              "median": 1.6967610000001514,
+              "p95": 1.745492000000013,
+              "max": 1.745492000000013
+            },
+            "difference": {
+              "n": 15,
+              "min": 1.5562509999999747,
+              "median": 1.5942469999999958,
+              "p95": 1.7202930000003107,
+              "max": 1.7202930000003107
+            },
+            "intersection": {
+              "n": 15,
+              "min": 1.4513819999992847,
+              "median": 1.4716410000000906,
+              "p95": 1.4887470000003304,
+              "max": 1.4887470000003304
+            }
+          },
+          "ausgabeDreiecke": 896,
+          "bewertet": true
+        },
+        {
+          "zielDreiecke": 10000,
+          "eingabeDreiecke": 10000,
+          "alle": {
+            "n": 45,
+            "min": 8.278612999999496,
+            "median": 9.164026999999805,
+            "p95": 10.307045000000471,
+            "max": 10.379973000000064
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 10.12140399999953,
+              "median": 10.186901000000034,
+              "p95": 10.379973000000064,
+              "max": 10.379973000000064
+            },
+            "difference": {
+              "n": 15,
+              "min": 9.104450000000725,
+              "median": 9.164026999999805,
+              "p95": 9.35950800000046,
+              "max": 9.35950800000046
+            },
+            "intersection": {
+              "n": 15,
+              "min": 8.278612999999496,
+              "median": 8.368359999999484,
+              "p95": 8.415226999999504,
+              "max": 8.415226999999504
+            }
+          },
+          "ausgabeDreiecke": 7140,
+          "bewertet": true
+        },
+        {
+          "zielDreiecke": 20000,
+          "eingabeDreiecke": 19600,
+          "alle": {
+            "n": 45,
+            "min": 14.526683000000048,
+            "median": 16.732825999999477,
+            "p95": 20.793188999999984,
+            "max": 29.903659999999945
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 18.66031000000021,
+              "median": 18.990963000000193,
+              "p95": 29.903659999999945,
+              "max": 29.903659999999945
+            },
+            "difference": {
+              "n": 15,
+              "min": 16.4737329999989,
+              "median": 16.687276000000566,
+              "p95": 17.786716000000524,
+              "max": 17.786716000000524
+            },
+            "intersection": {
+              "n": 15,
+              "min": 14.526683000000048,
+              "median": 14.77564700000039,
+              "p95": 20.91981499999929,
+              "max": 20.91981499999929
+            }
+          },
+          "ausgabeDreiecke": 13572,
+          "bewertet": true
+        },
+        {
+          "zielDreiecke": 50000,
+          "eingabeDreiecke": 50176,
+          "alle": {
+            "n": 45,
+            "min": 33.87576099999933,
+            "median": 39.720108999999866,
+            "p95": 45.95864900000015,
+            "max": 46.405344999999215
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 44.47743900000023,
+              "median": 45.19861200000014,
+              "p95": 46.405344999999215,
+              "max": 46.405344999999215
+            },
+            "difference": {
+              "n": 15,
+              "min": 39.043611999999484,
+              "median": 39.720108999999866,
+              "p95": 41.0222249999988,
+              "max": 41.0222249999988
+            },
+            "intersection": {
+              "n": 15,
+              "min": 33.87576099999933,
+              "median": 34.29960700000083,
+              "p95": 35.402022000000215,
+              "max": 35.402022000000215
+            }
+          },
+          "ausgabeDreiecke": 33724,
+          "bewertet": false
+        }
+      ],
+      [
+        {
+          "zielDreiecke": 1000,
+          "eingabeDreiecke": 1024,
+          "alle": {
+            "n": 45,
+            "min": 1.443347000000358,
+            "median": 1.5695880000002944,
+            "p95": 1.7005890000000363,
+            "max": 1.8331619999989925
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 1.6646479999999428,
+              "median": 1.6832460000005085,
+              "p95": 1.8331619999989925,
+              "max": 1.8331619999989925
+            },
+            "difference": {
+              "n": 15,
+              "min": 1.551661999999851,
+              "median": 1.5695880000002944,
+              "p95": 1.603716000001441,
+              "max": 1.603716000001441
+            },
+            "intersection": {
+              "n": 15,
+              "min": 1.443347000000358,
+              "median": 1.4711500000012165,
+              "p95": 1.5007209999985207,
+              "max": 1.5007209999985207
+            }
+          },
+          "ausgabeDreiecke": 896,
+          "bewertet": true
+        },
+        {
+          "zielDreiecke": 10000,
+          "eingabeDreiecke": 10000,
+          "alle": {
+            "n": 45,
+            "min": 8.165216000001237,
+            "median": 9.07951299999877,
+            "p95": 10.23962400000164,
+            "max": 11.44431799999984
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 10.003394999999728,
+              "median": 10.07883000000038,
+              "p95": 11.44431799999984,
+              "max": 11.44431799999984
+            },
+            "difference": {
+              "n": 15,
+              "min": 9.028118000000177,
+              "median": 9.07951299999877,
+              "p95": 9.589341999999306,
+              "max": 9.589341999999306
+            },
+            "intersection": {
+              "n": 15,
+              "min": 8.165216000001237,
+              "median": 8.222461999999723,
+              "p95": 9.022924000000785,
+              "max": 9.022924000000785
+            }
+          },
+          "ausgabeDreiecke": 7140,
+          "bewertet": true
+        },
+        {
+          "zielDreiecke": 20000,
+          "eingabeDreiecke": 19600,
+          "alle": {
+            "n": 45,
+            "min": 14.518210000000181,
+            "median": 16.72406199999932,
+            "p95": 18.698151999999027,
+            "max": 20.514345999999932
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 18.12725600000158,
+              "median": 18.33461999999963,
+              "p95": 19.570509999999558,
+              "max": 19.570509999999558
+            },
+            "difference": {
+              "n": 15,
+              "min": 16.48276900000019,
+              "median": 16.72406199999932,
+              "p95": 20.514345999999932,
+              "max": 20.514345999999932
+            },
+            "intersection": {
+              "n": 15,
+              "min": 14.518210000000181,
+              "median": 14.917875999999524,
+              "p95": 16.06196799999998,
+              "max": 16.06196799999998
+            }
+          },
+          "ausgabeDreiecke": 13572,
+          "bewertet": true
+        },
+        {
+          "zielDreiecke": 50000,
+          "eingabeDreiecke": 50176,
+          "alle": {
+            "n": 45,
+            "min": 33.814620000001014,
+            "median": 39.25415500000054,
+            "p95": 43.62305599999854,
+            "max": 44.28911599999992
+          },
+          "proOperation": {
+            "union": {
+              "n": 15,
+              "min": 42.64310300000034,
+              "median": 43.091544999999314,
+              "p95": 44.28911599999992,
+              "max": 44.28911599999992
+            },
+            "difference": {
+              "n": 15,
+              "min": 38.155453999999736,
+              "median": 39.25415500000054,
+              "p95": 41.31188399999883,
+              "max": 41.31188399999883
+            },
+            "intersection": {
+              "n": 15,
+              "min": 33.814620000001014,
+              "median": 34.52772200000072,
+              "p95": 35.68004699999983,
+              "max": 35.68004699999983
+            }
+          },
+          "ausgabeDreiecke": 33724,
+          "bewertet": false
+        }
+      ]
+    ],
+    "union44": [
+      {
+        "n": 20,
+        "min": 7.165598999999929,
+        "median": 7.230431000000408,
+        "p95": 7.861677000000782,
+        "max": 9.26827300000059
+      },
+      {
+        "n": 20,
+        "min": 7.193135999999868,
+        "median": 7.333115000000362,
+        "p95": 8.39759199999935,
+        "max": 9.192414999999528
+      },
+      {
+        "n": 20,
+        "min": 7.175912999999127,
+        "median": 7.290972000000693,
+        "p95": 8.56155100000069,
+        "max": 16.851214000000255
+      }
+    ]
+  }
+}
